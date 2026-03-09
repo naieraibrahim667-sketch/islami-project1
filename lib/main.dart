@@ -1,5 +1,5 @@
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+
+ import 'package:flutter/material.dart';
 
 main(){
   runApp(MyApp());
@@ -13,3 +13,4 @@ class MyApp extends StatelessWidget {
   }
 }
 
+ // splash feature
